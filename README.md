@@ -17,6 +17,8 @@
 
 ### About me
 
+<img src="./assets/mascot.svg" align="right" width="220" alt="Animated chibi anime coder typing on a laptop">
+
 - 🎓 BS Computer Science at **UET Taxila** (2023 – 2027)
 - 🛡️ Former **Web Developer Intern at National CERT**, Islamabad (PHP, Laravel, MySQL)
 - 🧠 Working on **computer vision**, **LLM agents** (LangChain, LangGraph) and **MLOps**
