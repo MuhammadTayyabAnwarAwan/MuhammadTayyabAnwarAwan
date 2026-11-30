@@ -1,7 +1,8 @@
-<h1 align="center">Muhammad Tayyab Anwar Awan</h1>
+<p align="center">
+  <img src="./assets/header.svg" alt="Muhammad Tayyab Anwar Awan. AI / ML Engineer, Computer Vision, LLM Agents." width="100%">
+</p>
 
 <p align="center">
-  <b>AI / ML Engineer in the making · Computer Vision · LLM Agents · CS @ UET Taxila</b><br>
   I build AI systems that see, reason and ship: from pose-tracking pipelines to containerised LLM agents.
 </p>
 
@@ -71,4 +72,6 @@
 
 ---
 
-<p align="center"><i>Building in public. Feedback and collaboration are welcome.</i></p>
+<p align="center">
+  <img src="./assets/footer.svg" alt="Thanks for visiting" width="100%">
+</p>
