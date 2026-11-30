@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" role="img" aria-label="Thanks for visiting">
+  <title>Thanks for visiting</title>
+  <style>
+    .mono { font-family: Consolas, "SFMono-Regular", Menlo, "Liberation Mono", monospace; }
+    .wire { stroke: #24415e; stroke-width: 1.5; stroke-dasharray: 4 6; animation: flow 3s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+    @media (prefers-reduced-motion: reduce) { .wire { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2dd4bf" stop-opacity="1"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line class="wire" x1="40" y1="30" x2="960" y2="30"/>
+  <rect x="0" y="29" width="140" height="2" fill="url(#fade)">
+    <animate attributeName="x" values="-140;1000" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="40" cy="30" r="5" fill="#0a101c" stroke="#2dd4bf" stroke-width="2"/>
+  <circle cx="960" cy="30" r="5" fill="#0a101c" stroke="#2dd4bf" stroke-width="2"/>
+  <circle r="4" fill="#fbbf24"><animateMotion dur="4s" repeatCount="indefinite" path="M40 30 L960 30"/></circle>
+  <text class="mono" x="500" y="70" font-size="14" letter-spacing="2" fill="#6b7d96" text-anchor="middle">ping -c 1 tayyab  →  64 bytes: thanks for visiting</text>
+</svg>
