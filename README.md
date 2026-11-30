@@ -33,7 +33,7 @@
 | 🏀 **[Basketball Player Similarity](https://github.com/MuhammadTayyabAnwarAwan/basketball-similarity)** | Detects, tracks and compares players across match videos. YOLOv8 tracking + MediaPipe 33-keypoint pose, IoU matching, temporal smoothing, and a similarity engine scoring position, joint angles, velocity and body shape. | FastAPI · YOLOv8 · MediaPipe · OpenCV |
 | 🪐 **[Astro-Pak: Exoplanet Classifier](https://github.com/MuhammadTayyabAnwarAwan/exoplanet-api)**<br><sub>NASA Space Apps Challenge</sub> | ML classifier for exoplanet candidates using NASA Kepler, K2 and TESS data, served through an API. | Python · Scikit-learn · FastAPI |
 | ❤️ **[Heart Disease Risk Predictor](https://github.com/MuhammadTayyabAnwarAwan/ML-Heart-Disease-Predictor)** | End-to-end KNN model with a Streamlit app for real-time risk predictions. | Scikit-learn · Pandas · Streamlit |
-| 🚢 **[Titanic Survival Prediction](https://github.com/MuhammadTayyabAnwarAwan/titanic-ml-project)** | Logistic Regression and Random Forest with GridSearchCV tuning, reaching **82% accuracy**. | Pandas · Scikit-learn · Seaborn |
+| 🚢 **[Titanic Survival Prediction](https://github.com/MuhammadTayyabAnwarAwan/titanic-ml-project)** | End-to-end pipeline: data cleaning, encoding and a Logistic Regression model reaching **80.3% test accuracy**. | Pandas · Scikit-learn · Seaborn |
 
 ---
 
