@@ -71,10 +71,4 @@
 
 ---
 
-### GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadTayyabAnwarAwan&theme=github-compact&hide_border=true" alt="Contribution graph" width="100%">
-</p>
-
 <p align="center"><i>Building in public. Feedback and collaboration are welcome.</i></p>
