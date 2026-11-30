@@ -15,6 +15,12 @@
 
 ---
 
+### 📚 Learning in public
+
+**[My CS Learning Hub](https://github.com/MuhammadTayyabAnwarAwan/my-cs-learning-hub)**: my 6-month, day-by-day programme covering NeetCode 150, SQL 50, 39 Computer Vision / NLP / LLM projects, 24 landmark research papers, System Design and CS core. Progress updates automatically every day.
+
+---
+
 ### About me
 
 <img src="./assets/mascot.svg" align="right" width="220" alt="Animated chibi anime coder typing on a laptop">
